@@ -1,6 +1,6 @@
 ---
-title: Example Category
-description: A description of this category
+title: 'Control System'
+description: 控制系统笔记
 image:
 
 # Badge style

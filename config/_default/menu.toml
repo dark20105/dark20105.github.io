@@ -8,12 +8,13 @@
 #newtab = true
 
 [[social]]
-    identifier = "github"
-    name       = "GitHub"
-    url        = "https://github.com/CaiJimmy/hugo-theme-stack"
+    identifier = "gitlab"
+    name       = "GitLab"
+    url        = "https://gitlab.com/pumpkin_rice"
 
     [social.params]
-        icon = "brand-github"
+        # 图标来源： https://www.svgrepo.com/download/365442/gitlab-logo-thin.svg
+        icon = "gitlab-svgrepo"
 
 [[social]]
     identifier = "twitter"
